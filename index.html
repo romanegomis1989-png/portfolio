@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Romane Gomis — Portfolio BTS SIO</title>
+  <meta name="description" content="Portfolio BTS SIO SLAM — Développeuse, alternante au CEA Marcoule." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo"></a>
+      <ul class="nav-links">
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#experience">Expérience</a></li>
+        <li><a href="#cea">Entreprise - Le CEA</a></li>
+        <li><a href="#alternance">Mon alternance</a></li>
+        <li><a href="#situations">Situations pro</a></li>
+        <li><a href="#projects">Projets</a></li>
+        <li><a href="#skills">Compétences</a></li>
+        <li><a href="#formation">Formation</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav-burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mobile-link">À propos</a>
+    <a href="#experience" class="mobile-link">Expérience</a>
+    <a href="#cea" class="mobile-link">Le CEA</a>
+    <a href="#alternance" class="mobile-link">Mon alternance</a>
+    <a href="#situations" class="mobile-link">Situations pro</a>
+    <a href="#projects" class="mobile-link">Projets</a>
+    <a href="#skills" class="mobile-link">Compétences</a>
+    <a href="#formation" class="mobile-link">Formation</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       HERO
+  ══════════════════════════════════════ -->
+  <section id="hero">
+    <canvas id="starsCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow"></p>
+      <h1 class="hero-title">
+        <span class="line-1">Romane Gomis</span>
+        <span class="line-2 italic">Développeuse informatique</span>
+      </h1>
+      <p class="hero-sub">
+        Ayant grandi en Provence avec deux passions qui ne m'ont jamais vraiment quittée : l'informatique et la musique. L'attrait pour le code est arrivé tôt, dès le lycée — une curiosité naturelle pour comprendre comment les choses fonctionnent, comment on peut construire quelque chose à partir de rien d'autre que de la logique et du texte.
+      </p>
+      <div class="hero-tags">
+        <span class="htag">SQL Server</span>
+        <span class="htag">PHP · Laravel</span>
+        <span class="htag">Vue.js</span>
+        <span class="htag">Développement web</span>
+        <span class="htag htag-neutral">Provence · FR</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#projects" class="btn-primary">Mes projets</a>
+        <a href="#contact" class="btn-outline">Me contacter</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       À PROPOS
+  ══════════════════════════════════════ -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label">01 — À propos</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Qui suis-je ?</h2>
+          <p>Je m'appelle <strong>Romane</strong>, apprentie développeuse en première année de BTS SIO option SLAM. Passionnée par l'informatique depuis le lycée, j'ai choisi l'alternance pour apprendre directement sur le terrain, au contact de vrais projets et de vraies contraintes.</p>
+          <p>En dehors du code, je suis compositrice et sound designer sur Logic Pro, scénariste en développement, et passionnée par les phénomènes cosmiques et la structure narrative. Ces univers se nourrissent mutuellement.</p>
+          <p>Je suis basée en Provence, non loin d'Avignon. Je parle français et anglais.</p>
+        </div>
+        <div class="about-info">
+          <div class="info-row"><span class="ikey">Statut</span><span class="ival">Alternante BTS SIO</span></div>
+          <div class="info-row"><span class="ikey">Entreprise</span><span class="ival">CEA Marcoule</span></div>
+          <div class="info-row"><span class="ikey">Option</span><span class="ival">SLAM</span></div>
+          <div class="info-row"><span class="ikey">Promotion</span><span class="ival">2025 — 2027</span></div>
+          <div class="info-row"><span class="ikey">Localisation</span><span class="ival">Provence, FR</span></div>
+          <div class="info-row"><span class="ikey">Langues</span><span class="ival">FR · EN</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       EXPÉRIENCE
+  ══════════════════════════════════════ -->
+  <section id="experience" class="section section-dark">
+    <div class="container">
+      <div class="section-label">02 — Expérience</div>
+      <h2 class="section-title">Parcours professionnel</h2>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot dot-accent"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2025 — Aujourd'hui</div>
+            <h3>Apprentie Développeuse — CEA Marcoule</h3>
+            <p class="timeline-place">Direction informatique · Département applicatifs métier</p>
+            <p>Développement et maintenance des applicatifs internes. Rédaction de scripts SQL Server de migration et d'anonymisation. Traitement des tickets de support utilisateurs.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot dot-purple"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2023 — Aujourd'hui</div>
+            <h3>Sound Designer / Compositrice (Freelance)</h3>
+            <p class="timeline-place">Design sonore, mixage, composition musicale · Provence, France</p>
+            <p>Production de créations sonores originales pour divers projets audiovisuels. Mixage audio et post-production sur Logic Pro.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       LE CEA
+  ══════════════════════════════════════ -->
+  <section id="cea" class="section">
+    <div class="container">
+      <div class="section-label">03 — Entreprise</div>
+      <h2 class="section-title">CEA <em class="italic">Marcoule</em></h2>
+
+      <p class="lead-text">
+        Le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) est un organisme public de recherche français, créé en 1945 par Charles de Gaulle. Acteur incontournable de la recherche scientifique et technologique, il intervient dans quatre grands domaines : la défense &amp; sécurité, l'énergie nucléaire, les technologies numériques et la santé.
+      </p>
+
+      <div class="cea-stats-grid">
+        <div class="cea-stat-card">
+          <div class="cea-stat-num">1945</div>
+          <div class="cea-stat-label">Année de création</div>
+        </div>
+        <div class="cea-stat-card">
+          <div class="cea-stat-num">21 800</div>
+          <div class="cea-stat-label">Collaborateurs</div>
+        </div>
+        <div class="cea-stat-card">
+          <div class="cea-stat-num">9</div>
+          <div class="cea-stat-label">Centres en France</div>
+        </div>
+        <div class="cea-stat-card">
+          <div class="cea-stat-num">6,1 Md€</div>
+          <div class="cea-stat-label">Budget annuel (2023)</div>
+        </div>
+        <div class="cea-stat-card">
+          <div class="cea-stat-num">7 200</div>
+          <div class="cea-stat-label">Familles de brevets</div>
+        </div>
+        <div class="cea-stat-card">
+          <div class="cea-stat-num">700</div>
+          <div class="cea-stat-label">Partenaires industriels</div>
+        </div>
+      </div>
+
+      <!-- Centres -->
+      <div class="cea-block-card">
+        <div class="cea-block-icon-wrap">🗺️</div>
+        <div class="cea-block-body">
+          <div class="cea-block-title">Les centres en France</div>
+          <p class="cea-block-text">Le CEA est implanté sur neuf centres répartis sur l'ensemble du territoire. Les centres civils de Paris-Saclay (Essonne) et Grenoble (Isère) concentrent la recherche technologique et fondamentale. Les centres nucléaires de Cadarache (Bouches-du-Rhône) et Marcoule (Gard) sont dédiés à l'énergie et au cycle du combustible. Les centres militaires — DAM-Île-de-France, Cesta (Gironde), Gramat (Lot), Valduc (Côte-d'Or) et Le Ripault (Indre-et-Loire) — relèvent de la Direction des applications militaires.</p>
+          <div class="pill-row">
+            <span class="cpill">Paris-Saclay (91)</span>
+            <span class="cpill">Grenoble (38)</span>
+            <span class="cpill">Cadarache (13)</span>
+            <span class="cpill cpill-accent">Marcoule (30)</span>
+            <span class="cpill">Cesta (33)</span>
+            <span class="cpill">Gramat (46)</span>
+            <span class="cpill">Valduc (21)</span>
+            <span class="cpill">Le Ripault (37)</span>
+            <span class="cpill">DAM-ÎdF</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Directions -->
+      <div class="cea-block-card">
+        <div class="cea-block-icon-wrap">🏛️</div>
+        <div class="cea-block-body">
+          <div class="cea-block-title">Directions opérationnelles</div>
+          <p class="cea-block-text">Le CEA s'organise autour de quatre directions opérationnelles, accompagnées de directions fonctionnelles transverses (finances, RH, juridique, communication, systèmes d'information, achats…).</p>
+          <div class="directions-grid">
+            <div class="direction-item">
+              <div class="direction-abbr">DES</div>
+              <div class="direction-name">Direction des Énergies</div>
+              <div class="direction-desc">Énergie nucléaire, cycle du combustible, énergies renouvelables, réacteurs de 4e génération.</div>
+            </div>
+            <div class="direction-item">
+              <div class="direction-abbr">DAM</div>
+              <div class="direction-name">Direction des Applications Militaires</div>
+              <div class="direction-desc">Conception et garantie des têtes nucléaires, chaufferies des sous-marins, lutte anti-prolifération.</div>
+            </div>
+            <div class="direction-item">
+              <div class="direction-abbr">DRT</div>
+              <div class="direction-name">Direction de la Recherche Technologique</div>
+              <div class="direction-desc">Transition numérique, santé publique, technologies pour l'industrie. Développement et transfert vers le secteur privé.</div>
+            </div>
+            <div class="direction-item">
+              <div class="direction-abbr">DRF</div>
+              <div class="direction-name">Direction de la Recherche Fondamentale</div>
+              <div class="direction-desc">Biotechnologies, physique, nanosciences, sciences de la matière et de l'Univers.</div>
+            </div>
+          </div>
+          <p class="cea-block-text" style="margin-top:1rem;">Le CEA administre également l'<strong>INSTN</strong> (Institut National des Sciences et Techniques Nucléaires), organisme d'enseignement supérieur et de formation continue implanté notamment sur le site de Marcoule.</p>
+        </div>
+      </div>
+
+      <!-- Marcoule -->
+      <div class="cea-block-card">
+        <div class="cea-block-icon-wrap">📍</div>
+        <div class="cea-block-body">
+          <div class="cea-block-title">Le site de Marcoule</div>
+          <p class="cea-block-text">Le centre de Marcoule est implanté en terres gardoise et drômoise, sur les rives du Rhône, entre Avignon et Nîmes. Inauguré en 1955, c'est l'un des sites nucléaires les plus anciens et importants de France — il accueillit les trois premiers réacteurs industriels français (G1, G2, G3) et la première usine de retraitement du combustible. Aujourd'hui, il réunit environ 1 500 collaborateurs permanents du CEA, auxquels s'ajoutent les salariés d'entreprises partenaires installées sur le même site (MELOX, SOCODEI, Orano…), faisant de Marcoule le premier pôle industriel et scientifique du Gard.</p>
+          <div class="pill-row" style="margin-top:0.8rem;">
+            <span class="cpill cpill-accent">Cycle du combustible</span>
+            <span class="cpill cpill-accent">Démantèlement nucléaire</span>
+            <span class="cpill cpill-accent">Réacteurs 4e génération</span>
+            <span class="cpill cpill-accent">Gestion des déchets radioactifs</span>
+            <span class="cpill cpill-accent">Chimie des actinides</span>
+            <span class="cpill cpill-accent">Transition énergétique</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Numérique -->
+      <div class="cea-block-card">
+        <div class="cea-block-icon-wrap">💻</div>
+        <div class="cea-block-body">
+          <div class="cea-block-title">Le numérique au cœur du CEA</div>
+          <p class="cea-block-text">Si l'image du CEA est souvent associée au nucléaire, le numérique y occupe une place croissante et stratégique. Les systèmes d'information internes soutiennent l'ensemble des activités de recherche, de sûreté et de gestion industrielle. La direction informatique de Marcoule développe et maintient des applicatifs métier critiques, gère des bases de données complexes et garantit la traçabilité des données dans un contexte réglementaire très exigeant. C'est dans ce cadre que s'inscrit mon alternance.</p>
+        </div>
+      </div>
+
+      <!-- Souveraineté -->
+      <div class="cea-block-card">
+        <div class="cea-block-icon-wrap">🏭</div>
+        <div class="cea-block-body">
+          <div class="cea-block-title">Rôle dans la souveraineté française</div>
+          <p class="cea-block-text">Le CEA Marcoule joue un rôle structurant dans la filière nucléaire nationale et dans la politique énergétique de la France. Il accompagne les industriels — notamment Orano et EDF — pour améliorer les performances du cycle du combustible et concevoir les installations de demain. Son travail sur le démantèlement est reconnu à l'échelle internationale. À travers l'INSTN, implanté sur le site, le CEA forme également les ingénieurs et techniciens de la filière, contribuant directement à la souveraineté industrielle et scientifique de la France.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       MON ALTERNANCE
+  ══════════════════════════════════════ -->
+  <section id="alternance" class="section section-dark">
+    <div class="container">
+      <div class="section-label">04 — Mon alternance</div>
+      <h2 class="section-title">Mon alternance au <em class="italic">CEA</em></h2>
+
+      <!-- Fiche de poste -->
+      <div class="alt-header-card">
+        <div class="alt-header-left">
+          <div class="alt-badge">Alternante BTS SIO — SLAM</div>
+          <div class="alt-poste">Développeuse informatique</div>
+          <div class="alt-sub">Département des Transports, Emballages et Logistique<br>CEA Marcoule · 2025 — 2027</div>
+        </div>
+        <div class="alt-header-right">
+          <div class="info-row"><span class="ikey">Département</span><span class="ival">DTEL</span></div>
+          <div class="info-row"><span class="ikey">Service</span><span class="ival">CSMF</span></div>
+          <div class="info-row"><span class="ikey">Contrat</span><span class="ival">Apprentissage</span></div>
+          <div class="info-row"><span class="ikey">Rythme</span><span class="ival">École / Entreprise</span></div>
+          <div class="info-row"><span class="ikey">Durée</span><span class="ival">2 ans (2025–2027)</span></div>
+        </div>
+      </div>
+
+      <!-- Rôle quotidien -->
+      <div class="subsection-label">Mon rôle</div>
+      <div class="cea-block-card">
+        <div class="cea-block-icon-wrap">🎯</div>
+        <div class="cea-block-body">
+          <div class="cea-block-title">Ce que je fais au quotidien</div>
+          <p class="cea-block-text">Au sein de la direction informatique du CEA Marcoule, j'interviens sur les applicatifs métier internes utilisés par les équipes de recherche et d'administration. Mon rôle couvre à la fois le développement de nouvelles fonctionnalités, la maintenance des applications existantes et le support aux utilisateurs. Je travaille principalement sur des environnements SQL Server avec SSMS, et je participe activement à la vie du service en traitant des tickets de support et en contribuant à l'analyse des besoins métier.</p>
+        </div>
+      </div>
+
+      <!-- Missions -->
+      <div class="subsection-label">Mes missions</div>
+      <div class="missions-grid">
+        <div class="mission-card">
+          <div class="mission-icon">🗄️</div>
+          <div class="mission-title">Scripts SQL Server</div>
+          <div class="mission-desc">Rédaction et mise à jour de scripts SQL de migration et d'anonymisation. Garantir l'intégrité et la confidentialité des données dans un contexte réglementaire strict.</div>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">📊</div>
+          <div class="mission-title">Tests de non-régression</div>
+          <div class="mission-desc">Mise en place et exécution de tests de non-régression sur diverses applications du CEA. Vérification de la conformité des évolutions avec les spécifications fonctionnelles et techniques.</div>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">📝</div>
+          <div class="mission-title">Rédaction de documentation</div>
+          <div class="mission-desc">Création et mise à jour de la documentation technique des applicatifs et des bases de données. Rédaction de guides utilisateurs et de procédures internes.</div>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">⚙️</div>
+          <div class="mission-title">Maintenance applicative</div>
+          <div class="mission-desc">Maintien en condition opérationnelle des applications et des outils métier internes. Analyse des dysfonctionnements et corrections.</div>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">🎫</div>
+          <div class="mission-title">Support utilisateurs</div>
+          <div class="mission-desc">Traitement des tickets de support remontés par les équipes internes. Diagnostic, communication avec les utilisateurs et résolution des incidents.</div>
+        </div>
+        <div class="mission-card">
+          <div class="mission-icon">🔍</div>
+          <div class="mission-title">Analyse et documentation</div>
+          <div class="mission-desc">Rédaction d'analyses comparatives, production de documentation technique et suivi des évolutions de version des systèmes en place.</div>
+        </div>
+      </div>
+
+      <!-- Travaux réalisés -->
+      <div class="subsection-label">Travaux réalisés &amp; à venir</div>
+      <div class="projets-timeline">
+
+        <div class="pt-item">
+          <div class="pt-dot pt-done"></div>
+          <div class="pt-content">
+            <span class="pt-badge badge-done">Réalisé</span>
+            <div class="pt-title">Rédaction de documentation technique pour diverses applications</div>
+            <div class="pt-desc">Rédaction de comptes rendus et release notes sur les évolutions, bugs et correctifs des applications.</div>
+          </div>
+        </div>
+
+        <div class="pt-item">
+          <div class="pt-dot pt-done"></div>
+          <div class="pt-content">
+            <span class="pt-badge badge-done">Réalisé</span>
+            <div class="pt-title">Test de Non-Régression</div>
+            <div class="pt-desc">Mise en place et exécution de tests de non-régression sur une application. Vérification de la conformité des évolutions avec les spécifications fonctionnelles et techniques.</div>
+          </div>
+        </div>
+
+        <div class="pt-item">
+          <div class="pt-dot pt-done"></div>
+          <div class="pt-content">
+            <span class="pt-badge badge-done">Réalisé</span>
+            <div class="pt-title">Création d'un modèle de mail pour les demandes d'évolution des applications</div>
+            <div class="pt-desc">Rédaction d'un modèle de mail type pour standardiser les demandes d'évolution sur les applications.</div>
+          </div>
+        </div>
+
+        <div class="pt-item">
+          <div class="pt-dot pt-done"></div>
+          <div class="pt-content">
+            <span class="pt-badge badge-done">En cours</span>
+            <div class="pt-title">Mise à jour anonymisation</div>
+            <div class="pt-desc">Plusieurs tickets. Mise à jour complète des scripts SQL Server pour couvrir les nouvelles versions d'un système.</div>
+          </div>
+        </div>
+
+        <div class="pt-item">
+          <div class="pt-dot pt-coming"></div>
+          <div class="pt-content">
+            <span class="pt-badge badge-coming">À venir</span>
+            <div class="pt-title">Évolutions d'une application</div>
+            <div class="pt-desc">Participation aux prochaines évolutions fonctionnelles de l'application : analyse des besoins, développement de nouvelles fonctionnalités et tests en environnement de recette.</div>
+          </div>
+        </div>
+
+        <div class="pt-item">
+          <div class="pt-dot pt-coming"></div>
+          <div class="pt-content">
+            <span class="pt-badge badge-coming">À venir</span>
+            <div class="pt-title">Création d'un outil de gestion du stockage informatique</div>
+            <div class="pt-desc">Création d'un outil permettant de gérer en temps réel le stockage informatique du département sur PC, tablettes et téléphones.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Pourquoi / Ambitions -->
+      <div class="two-col-cards">
+        <div class="tcc-card">
+          <div class="tcc-title">Pourquoi avoir choisi le CEA ?</div>
+          <p class="tcc-text">Le CEA Marcoule représentait pour moi une opportunité rare : travailler dans un environnement technique exigeant, au cœur d'une organisation qui opère à l'échelle nationale avec des enjeux réels en matière de sûreté, de données et de continuité de service. La rigueur attendue dans le développement et la gestion des données y est bien plus élevée qu'ailleurs, ce qui est exactement le type de contexte dans lequel je voulais me former.</p>
+        </div>
+        <div class="tcc-card">
+          <div class="tcc-title">Mes ambitions dans cette entreprise</div>
+          <p class="tcc-text">À court terme, je souhaite approfondir ma maîtrise des environnements SQL Server et contribuer à des projets de plus grande envergure sur les applicatifs métier. À plus long terme, j'aspire à prendre davantage d'autonomie sur des sujets de conception d'architecture de données et à m'impliquer dans des projets transverses mêlant développement web et bases de données.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       SITUATIONS PROFESSIONNELLES
+  ══════════════════════════════════════ -->
+  <section id="situations" class="section">
+    <div class="container">
+      <div class="section-label">05 — Situations professionnelles</div>
+      <h2 class="section-title">Situations <em class="italic">professionnelles</em></h2>
+      <p class="lead-text">
+        Dans le cadre de mon alternance au CEA Marcoule, j'ai été confrontée à des situations techniques concrètes nécessitant analyse, méthode et rigueur. Les deux situations présentées ci-dessous illustrent les compétences développées au cours de ma première année de BTS SIO SLAM.
+      </p>
+
+      <!-- ── SITUATION 1 ── -->
+      <div class="sp-card">
+        <div class="sp-header">
+          <div class="sp-num">01</div>
+          <div class="sp-header-body">
+            <div class="sp-tag">HTML · CSS Inline · Outlook · VSCode · Communication interne</div>
+            <h3 class="sp-title">Création des mails d'annonce de mise à jour applicative</h3>
+            <div class="sp-meta">CEA Marcoule · Direction informatique · 2025</div>
+          </div>
+          <span class="pt-badge badge-done" style="align-self:flex-start;">Réalisé</span>
+        </div>
+
+        <div class="sp-steps">
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Contexte
+            </div>
+            <div class="sp-step-body">
+              <p>Au sein de la direction informatique du CEA Marcoule, plusieurs applications métier font l'objet de mises à jour régulières : nouvelles fonctionnalités, corrections d'anomalies, évolutions techniques. À chaque nouvelle version, les utilisateurs internes doivent être informés des changements apportés et orientés vers la release note correspondante.</p>
+              <p>Cette communication était jusqu'alors assurée par des mails <strong>entièrement textuels</strong>, sans mise en forme, sans charte visuelle, et sans lien direct vers la documentation. Un mail par application était envoyé, mais leur apparence générique ne favorisait ni la lisibilité ni l'engagement des destinataires.</p>
+            </div>
+          </div>
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Problème rencontré
+            </div>
+            <div class="sp-step-body">
+              <p>Les anciens mails ne répondaient à aucun standard de communication interne : absence de couleur, de hiérarchie visuelle, de logo, et de lien cliquable vers les release notes. Résultat : les utilisateurs ne lisaient pas les annonces jusqu'au bout, ne savaient pas immédiatement quelle application était concernée, et ne cliquaient pas sur la documentation.</p>
+              <p>Il fallait concevoir un nouveau format de mail d'annonce, <strong>un modèle par application</strong>, respectant plusieurs contraintes techniques et visuelles : compatibilité totale avec <strong>Outlook</strong> (client mail imposé en entreprise), intégration du <strong>logo CEA</strong> comme seul élément image, et une <strong>couleur identitaire propre à chaque application</strong> pour les différencier au premier coup d'œil.</p>
+            </div>
+          </div>
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Analyse
+            </div>
+            <div class="sp-step-body">
+              <p>Avant de coder quoi que ce soit, j'ai analysé les contraintes spécifiques au rendu des mails HTML dans Outlook :</p>
+              <ul class="sp-list">
+                <li>Outlook utilise le moteur de rendu Word, qui ignore de nombreuses propriétés CSS modernes — pas de flexbox, pas de grid, support limité des marges et des polices externes</li>
+                <li>Les styles doivent être écrits en <strong>inline CSS</strong> directement sur chaque balise, les feuilles de style externes n'étant pas supportées</li>
+                <li>La mise en page doit reposer sur des <strong>tableaux HTML</strong> imbriqués, seule structure fiable pour Outlook</li>
+                <li>Les images externes sont bloquées par défaut — le logo CEA devait donc être intégré en <strong>pièce jointe liée</strong> (CID) ou hébergé sur un serveur interne accessible</li>
+              </ul>
+              <p>J'ai également défini la structure de contenu commune à tous les modèles : en-tête coloré avec logo, corps listant les améliorations, bouton d'appel à l'action vers la release note, pied de page institutionnel.</p>
+            </div>
+          </div>
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Ce que j'ai fait
+            </div>
+            <div class="sp-step-body">
+              <p>J'ai développé les modèles de mails sous <strong>Visual Studio Code</strong>, en créant un fichier <code style="background:rgba(107,47,191,0.15);color:var(--purple-light);padding:0.1rem 0.4rem;border-radius:3px;font-size:0.85em;">.html</code> et <code style="background:rgba(107,47,191,0.15);color:var(--purple-light);padding:0.1rem 0.4rem;border-radius:3px;font-size:0.85em;">.css</code> dédié par application :</p>
+              <ul class="sp-list">
+                <li>Structure entièrement en tableaux HTML imbriqués pour garantir la compatibilité Outlook</li>
+                <li>Styles 100% inline pour éviter tout problème de rendu lié aux feuilles de style externes</li>
+                <li>En-tête avec la <strong>couleur imposée de l'application</strong> concernée, intégrant le logo CEA</li>
+                <li>Section principale listant les améliorations de la version sous forme de liste à puces claire et hiérarchisée</li>
+                <li>Bouton cliquable vers la release note, stylisé en inline pour rester cliquable sous Outlook</li>
+                <li>Tests de rendu réalisés directement dans Outlook pour valider l'affichage avant diffusion</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="sp-step sp-step-last">
+            <div class="sp-step-label">
+              <span class="sp-step-dot sp-step-dot-accent"></span>
+              Résultat
+            </div>
+            <div class="sp-step-body">
+              <div class="sp-result-grid">
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Modèles de mails HTML livrés et opérationnels, un par application, compatibles Outlook</div>
+                </div>
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Identité visuelle cohérente avec la charte CEA grâce au logo intégré et aux couleurs applicatives</div>
+                </div>
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Lisibilité et engagement améliorés : les utilisateurs accèdent directement aux release notes via le lien intégré</div>
+                </div>
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Montée en compétence sur les contraintes du HTML mail et les spécificités de rendu Outlook</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="competences-referentiel">
+          <h4>Compétences du référentiel mobilisées</h4>
+          <div class="competences-grid">
+            <div class="competence-badge">
+              <span class="code">B1.3</span>
+              <span class="label">Développer la présence en ligne de l'organisation</span>
+            </div>
+            <div class="competence-badge">
+              <span class="code">B2.2 SLAM</span>
+              <span class="label">Assurer la maintenance corrective ou évolutive d'une solution applicative</span>
+            </div>
+            <div class="competence-badge">
+              <span class="code">B1.2</span>
+              <span class="label">Répondre aux incidents et aux demandes d'assistance et d'évolution</span>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /sp-card 1 -->
+
+      <!-- ── SITUATION 2 ── -->
+      <div class="sp-card">
+        <div class="sp-header">
+          <div class="sp-num">02</div>
+          <div class="sp-header-body">
+            <div class="sp-tag">Tests · Qualité logicielle · Recette</div>
+            <h3 class="sp-title">Tests de non-régression sur une application métier</h3>
+            <div class="sp-meta">CEA Marcoule · Direction informatique · 2025</div>
+          </div>
+          <span class="pt-badge badge-done" style="align-self:flex-start;">Réalisé</span>
+        </div>
+
+        <div class="sp-steps">
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Contexte
+            </div>
+            <div class="sp-step-body">
+              <p>Une application métier interne au CEA Marcoule, utilisée par les équipes opérationnelles pour le suivi et la gestion de certains processus internes. Elle fait l'objet de mises à jour régulières afin d'intégrer de nouvelles fonctionnalités ou de corriger des anomalies signalées par les utilisateurs.</p>
+              <p>Avant chaque mise en production d'une nouvelle version, un cycle de recette est obligatoire. Ce cycle inclut des <strong>tests de non-régression</strong>, dont l'objectif est de vérifier que les évolutions apportées n'ont pas introduit de régressions sur les fonctionnalités existantes — c'est-à-dire qu'aucune fonctionnalité auparavant opérationnelle n'a été cassée par les modifications récentes.</p>
+            </div>
+          </div>
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Problème rencontré
+            </div>
+            <div class="sp-step-body">
+              <p>À l'occasion de la campagne de recette, deux versions consécutives de cette application devaient être validées avant déploiement. Les évolutions embarquées touchaient plusieurs modules fonctionnels de l'application, créant un risque de régression sur des parcours utilisateurs sensibles.</p>
+              <p>La campagne de tests nécessitait de couvrir l'ensemble du périmètre fonctionnel testé habituellement, tout en intégrant la vérification des nouvelles fonctionnalités introduites. Le défi était de structurer et exécuter cette campagne de manière rigoureuse, dans un délai contraint, tout en produisant un compte rendu exploitable pour l'équipe.</p>
+            </div>
+          </div>
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Analyse
+            </div>
+            <div class="sp-step-body">
+              <p>Avant d'exécuter les tests, j'ai pris connaissance des éléments suivants :</p>
+              <ul class="sp-list">
+                <li>Les spécifications fonctionnelles et notes de version des releases, pour identifier les périmètres modifiés</li>
+                <li>Les cas de test existants utilisés lors des campagnes précédentes, pour m'appuyer sur une base déjà validée</li>
+                <li>Les anomalies connues et tickets ouverts, pour contextualiser les éventuels comportements inattendus observés pendant les tests</li>
+              </ul>
+              <p>Cette phase d'analyse m'a permis de prioriser les scénarios à rejouer en priorité : ceux couvrant les modules impactés par les évolutions, et ceux correspondant à des parcours critiques pour les utilisateurs finaux.</p>
+            </div>
+          </div>
+
+          <div class="sp-step">
+            <div class="sp-step-label">
+              <span class="sp-step-dot"></span>
+              Ce que j'ai fait
+            </div>
+            <div class="sp-step-body">
+              <p>J'ai exécuté la campagne de tests de non-régression sur l'environnement de recette de l'application, en suivant les cas de test définis :</p>
+              <ul class="sp-list">
+                <li>Exécution des scénarios de test sur l'ensemble des modules fonctionnels de l'application</li>
+                <li>Vérification du comportement attendu pour chaque cas, comparaison avec les résultats des versions précédentes</li>
+                <li>Identification et documentation des anomalies détectées : description du comportement observé, étapes de reproduction, niveau de criticité</li>
+                <li>Rédaction du compte rendu de campagne à destination de l'équipe de développement, listant les résultats par module</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="sp-step sp-step-last">
+            <div class="sp-step-label">
+              <span class="sp-step-dot sp-step-dot-accent"></span>
+              Résultat
+            </div>
+            <div class="sp-step-body">
+              <div class="sp-result-grid">
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Campagne complétée, compte rendu livré à l'équipe dans les délais impartis</div>
+                </div>
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Anomalies identifiées documentées et transmises à l'équipe de développement pour correction</div>
+                </div>
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Contribution à la mise en production d'une version stable de l'application, validée sans régression majeure</div>
+                </div>
+                <div class="sp-result-item">
+                  <div class="sp-result-icon">✓</div>
+                  <div>Montée en compétence sur les méthodologies de recette, la rédaction de cas de test et la communication technique</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="competences-referentiel">
+            <h4>Compétences du référentiel mobilisées</h4>
+            <div class="competences-grid">
+              <div class="competence-badge">
+                <span class="code">B2.1 SLAM</span>
+                <span class="label">Concevoir et développer une solution applicative</span>
+              </div>
+              <div class="competence-badge">
+                <span class="code">B2.2 SLAM</span>
+                <span class="label">Assurer la maintenance corrective ou évolutive d'une solution applicative</span>
+              </div>
+              <div class="competence-badge">
+                <span class="code">B1.2</span>
+                <span class="label">Répondre aux incidents et aux demandes d'assistance et d'évolution</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div><!-- /sp-card 2 -->
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       PROJETS
+  ══════════════════════════════════════ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-label">06 — Projets</div>
+      <h2 class="section-title">Mes projets en cours</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-tag">Application web · Laravel</div>
+          <h3>SoundForest</h3>
+          <p>SoundForest est une banque de sons en ligne entièrement gratuite, pensée pour tous les publics. Qu'il s'agisse de musiques libres de droit, d'ambiances naturelles ou urbaines, ou encore de bruitages variés, SoundForest met à disposition une bibliothèque riche et organisée pour satisfaire curieux, créateurs et professionnels.</p>
+            <div class="maquette-links">
+              <a href="https://soundforest-maquette.netfily.app" class="maquette-link" target="_blank" rel="noopener">Maquette SoundForest</a>
+            </div>
+            <br>
+          <div class="project-meta"><span>Laravel · MySQL · WaveSurfer</span></div>
+          <span class="project-badge badge-school">BTS SIO SLAM</span>
+        </div>
+
+        <div class="project-card">
+          <div class="project-tag">Outil interne · CEA</div>
+          <h3>Outil de gestion du stockage informatique</h3>
+          <p>Conception et développement d'un outil interne de gestion du parc informatique à destination de la direction informatique. Centraliser, fiabiliser et rendre accessible en temps réel les informations liées au matériel informatique du service.</p>
+          <div class="project-meta"><span>SQL Server · VSCode · Gestion de parc</span></div>
+          <span class="project-badge badge-cea">Demande du CEA</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       COMPÉTENCES
+  ══════════════════════════════════════ -->
+  <section id="skills" class="section section-dark">
+    <div class="container">
+      <div class="section-label">07 — Compétences &amp; savoir-faire</div>
+      <h2 class="section-title">Compétences &amp; savoir-faire</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group">
+          <h4 class="skill-group-title">Bases de données</h4>
+          <div class="skill-items">
+            <div class="skill-item"><span>SQL Server</span><div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div></div>
+            <div class="skill-item"><span>SSMS · T-SQL</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></div>
+            <div class="skill-item"><span>MySQL</span><div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group-title">Développement web</h4>
+          <div class="skill-items">
+            <div class="skill-item"><span>PHP / Laravel</span><div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div></div>
+            <div class="skill-item"><span>HTML / CSS / JavaScript</span><div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div></div>
+            <div class="skill-item"><span>Python</span><div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group-title">Outils &amp; méthodes</h4>
+          <div class="skill-items">
+            <div class="skill-item"><span>Git · VS Code</span><div class="skill-bar"><div class="skill-fill" style="--w:68%"></div></div></div>
+            <div class="skill-item"><span>Support tickets</span><div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div></div>
+            <div class="skill-item"><span>Rédaction technique</span><div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <h4 class="skill-group-title">Créatif</h4>
+          <div class="skill-items">
+            <div class="skill-item"><span>Logic Pro</span><div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div></div>
+            <div class="skill-item"><span>Écriture scénario</span><div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div></div>
+            <div class="skill-item"><span>Design sonore / Mixage</span><div class="skill-bar"><div class="skill-fill" style="--w:87%"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       FORMATION
+  ══════════════════════════════════════ -->
+  <section id="formation" class="section">
+    <div class="container">
+      <div class="section-label">08 — Formation</div>
+      <h2 class="section-title">Mon parcours</h2>
+
+      <div class="formation-cards">
+        <div class="formation-card">
+          <div class="formation-year">2025 — 2027</div>
+          <div class="formation-title">BTS SIO — Option SLAM</div>
+          <div class="formation-school">Services Informatiques aux Organisations<br>Alternance · CEA Marcoule</div>
+        </div>
+        <div class="formation-card">
+          <div class="formation-year">2021 — 2023</div>
+          <div class="formation-title">Bachelor Sound Designer</div>
+          <div class="formation-school">Diplôme audiovisuel · Composition musicale, montage audio, design sonore, mixage, enregistrement, mastering</div>
+        </div>
+        <div class="formation-card">
+          <div class="formation-year">2017 — 2020</div>
+          <div class="formation-title">Baccalauréat Technologique</div>
+          <div class="formation-school">Option SIN — Système Informatique du Numérique</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════
+       CONTACT
+  ══════════════════════════════════════ -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-label">09 — Contact</div>
+      <div class="contact-inner">
+        <h2 class="section-title contact-title">Travaillons ensemble !</h2>
+        <p class="contact-sub">Une question, une opportunité, un projet en tête ou simplement envie d'échanger ? Je réponds rapidement !</p>
+        <a href="mailto:romane.gomis1989@gmail.com" class="btn-primary btn-large">✉ Envoyer un message</a>
+        <div class="contact-links">
+          <a href="https://github.com/romanegomis1989-png" class="contact-link" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://youtube.com/@romane_music" class="contact-link" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year"></span> Romane Gomis — BTS SIO SLAM</p>
+      <p class="footer-right">portfolio · v2.0</p>
+    </div>
+  </footer>
+
+  <!-- Bouton retour en haut -->
+  <button id="scroll-top" title="Retour en haut">↑</button>
+
+  <script src="js/stars.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
